@@ -1,9 +1,9 @@
 {
   "schema": "build-info-v1",
-  "last_commit_sha": "48e2e5b01ad4913c416c01adce7beff66e18ca46",
-  "last_commit_short_sha": "48e2e5b",
-  "last_commit_iso": "2026-12-07T21:35:59Z",
-  "last_commit_subject": "November ingest: corpus to 97, results republished",
-  "generated_utc": "2026-12-07T21:46:15+00:00",
+  "last_commit_sha": "b5ae9ed69f51b4717f09acd49bf7cbde9666d292",
+  "last_commit_short_sha": "b5ae9ed",
+  "last_commit_iso": "2026-12-07T22:28:46Z",
+  "last_commit_subject": "November episode: Insurance flipped",
+  "generated_utc": "2026-12-07T22:33:21+00:00",
   "note": "Written by pipeline/build_build_info.py from git log -1 at the time it ran. Not a claim about the data's vintage - data/index.json carries its own generated_utc."
 }
