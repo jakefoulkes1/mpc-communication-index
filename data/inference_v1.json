@@ -2,105 +2,105 @@
   "schema": "inference-v1",
   "newey_west_maxlags": 4,
   "full_sample": {
-    "n": 93,
+    "n": 94,
     "spec3_surprise_on_lagged_index": {
-      "n": 93,
+      "n": 94,
       "newey_west_maxlags": 4,
-      "r_squared": 0.0463,
+      "r_squared": 0.0455,
       "coefficients": {
         "const": {
-          "coef": 1.599056,
-          "t": 1.2761,
-          "p": 0.2019
+          "coef": 1.612249,
+          "t": 1.2902,
+          "p": 0.197
         },
         "lagged_index": {
-          "coef": -2.079304,
-          "t": -2.0798,
-          "p": 0.0375
+          "coef": -2.061947,
+          "t": -2.064,
+          "p": 0.039
         }
       }
     },
     "spec3_surprise_on_lagged_index_and_skew": {
-      "n": 93,
+      "n": 94,
       "newey_west_maxlags": 4,
-      "r_squared": 0.0503,
+      "r_squared": 0.0486,
       "coefficients": {
         "const": {
-          "coef": 1.522253,
-          "t": 1.2246,
-          "p": 0.2207
+          "coef": 1.547959,
+          "t": 1.2498,
+          "p": 0.2114
         },
         "lagged_index": {
-          "coef": -1.974653,
-          "t": -1.9798,
-          "p": 0.0477
+          "coef": -1.967941,
+          "t": -1.9724,
+          "p": 0.0486
         },
         "lagged_skew": {
-          "coef": -825.472327,
-          "t": -0.985,
-          "p": 0.3246
+          "coef": -716.692369,
+          "t": -0.8941,
+          "p": 0.3713
         }
       }
     },
     "spec2_ordered_logit_lr_test": {
-      "n": 93,
+      "n": 94,
       "converged": true,
-      "log_likelihood_restricted_implied_change_only": -12.6632,
-      "log_likelihood_full_plus_lagged_index": -12.4354,
-      "lr_statistic": 0.4556,
+      "log_likelihood_restricted_implied_change_only": -12.8022,
+      "log_likelihood_full_plus_lagged_index": -12.5812,
+      "lr_statistic": 0.4421,
       "degrees_of_freedom": 1,
-      "p_value": 0.4997
+      "p_value": 0.5061
     }
   },
   "fragility_check_subsample": {
     "start_date": "2023-09-01",
     "results": {
-      "n": 25,
+      "n": 26,
       "spec3_surprise_on_lagged_index": {
-        "n": 25,
+        "n": 26,
         "newey_west_maxlags": 4,
-        "r_squared": 0.087,
+        "r_squared": 0.0823,
         "coefficients": {
           "const": {
-            "coef": 2.853939,
-            "t": 1.6915,
-            "p": 0.0907
+            "coef": 2.874291,
+            "t": 1.6996,
+            "p": 0.0892
           },
           "lagged_index": {
-            "coef": -2.966896,
-            "t": -1.3477,
-            "p": 0.1777
+            "coef": -2.880666,
+            "t": -1.325,
+            "p": 0.1852
           }
         }
       },
       "spec3_surprise_on_lagged_index_and_skew": {
-        "n": 25,
+        "n": 26,
         "newey_west_maxlags": 4,
-        "r_squared": 0.0914,
+        "r_squared": 0.0844,
         "coefficients": {
           "const": {
-            "coef": 2.851518,
-            "t": 1.6795,
-            "p": 0.0931
+            "coef": 2.87462,
+            "t": 1.6944,
+            "p": 0.0902
           },
           "lagged_index": {
-            "coef": -2.929448,
-            "t": -1.3408,
-            "p": 0.18
+            "coef": -2.846829,
+            "t": -1.321,
+            "p": 0.1865
           },
           "lagged_skew": {
-            "coef": -557.736047,
-            "t": -0.4416,
-            "p": 0.6588
+            "coef": -379.286637,
+            "t": -0.3314,
+            "p": 0.7404
           }
         }
       },
       "spec2_ordered_logit_lr_test": {
-        "n": 25,
+        "n": 26,
         "converged": false,
         "note": "one or both ordered-logit fits did not converge - LR test not computed"
       }
     }
   },
-  "notes": "Published specifications on 93 scheduled meetings (full sample) / 25 (later subsample). Lagged index and skew use the previous meeting, as in ladder L3. The later subsample overlaps the full sample and is not an independent replication. Its ordered-logit fit did not converge; its LR test is not computed. See DECISIONS.md 2026-07-11 and the interpretation correction dated 2026-10-10."
+  "notes": "Published specifications on 94 scheduled meetings (full sample) / 26 (later subsample). Lagged index and skew use the previous meeting, as in ladder L3. The later subsample overlaps the full sample and is not an independent replication. Its ordered-logit fit did not converge; its LR test is not computed. See DECISIONS.md 2026-07-11 and the interpretation correction dated 2026-10-10."
 }

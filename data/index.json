@@ -1,6 +1,6 @@
 {
   "schema": "index-v1",
-  "generated_utc": "2026-10-05T12:42:44+00:00",
+  "generated_utc": "2026-12-07T21:23:32+00:00",
   "lexicon": "abg_2012 (Apel & Blix Grimaldi 2012, verbatim - see pipeline/score/lexicon/abg_2012.json and DECISIONS.md). starter_v0 remains in the repo as plumbing only and is no longer used in any output.",
   "neutral_value": 1.0,
   "documents": [
@@ -1539,6 +1539,22 @@
       "abg_hawk": 4,
       "abg_dove": 2,
       "abg_net_index": 1.3333
+    },
+    {
+      "doc_id": "minutes-2026-11",
+      "type": "minutes",
+      "meeting_end": "2026-11-04",
+      "published": "2026-11-05",
+      "decision": "increase Bank Rate by 0.25 percentage points, to 4%",
+      "vote": "8-1",
+      "raw_vote_text": "Related links Related links Our latest decision explained Monetary Policy Report - November 2026 Current Bank Rate Next due: 17 December 2026 Monetary Policy Summary and minutes of the Monetary Policy Committee meeting on 4 November 2026 PDF 0.2MB) PDF Close dialog Published on 05 November 2026 Monetary Policy Summary, November 2026 At its meeting ending on 4 November 2026, the Monetary Policy Committee (MPC) voted by a majority of 8\u20131 to increase Bank Rate by 0.25 percentage points, to 4%.",
+      "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "source_kind": "html",
+      "word_count": 4620,
+      "sha256": "91794b2868624fe99354491e73f8a41207b483d579f58ca807c01b85610b5294",
+      "abg_hawk": 5,
+      "abg_dove": 2,
+      "abg_net_index": 1.4286
     }
   ],
   "series": [
@@ -2021,6 +2037,11 @@
       "date": "2026-09-17",
       "abg_net_index": 1.3333,
       "doc_id": "minutes-2026-09"
+    },
+    {
+      "date": "2026-11-05",
+      "abg_net_index": 1.4286,
+      "doc_id": "minutes-2026-11"
     }
   ]
 }

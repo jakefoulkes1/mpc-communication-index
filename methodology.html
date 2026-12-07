@@ -30,7 +30,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <!-- fallback:ogalt -->
-<meta property="og:image:alt" content="The A&amp;BG communication index for Bank of England MPC minutes, August 2015 to September 2026, plotted against its neutral value.">
+<meta property="og:image:alt" content="The A&amp;BG communication index for Bank of England MPC minutes, August 2015 to November 2026, plotted against its neutral value.">
 <!-- /fallback:ogalt -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Methodology — MPC Communication Index">
@@ -49,7 +49,7 @@
     and where the evidence falls short.
     <a href="https://github.com/jakefoulkes1/mpc-communication-index/blob/main/DECISIONS.md">Dated decisions log</a>.</p>
     <!-- Status line: the same generated regions as index.html's masthead. -->
-    <p class="status-line" id="status-line"><!-- fallback:status --><a href="index.html#call-card">3 locked calls</a> <span class="sep" aria-hidden="true">&middot;</span> next lock 16 December 2026 <span class="sep" aria-hidden="true">&middot;</span> 96 documents<!-- /fallback:status --> <span class="sep" aria-hidden="true">&middot;</span> <span id="build-stamp"><!-- fallback:buildstamp -->site built 7 December 2026 (<a href="https://github.com/jakefoulkes1/mpc-communication-index/commit/3d4a38d5041672abfd5146cc2278896bf4ae0f3a"><code>3d4a38d</code></a>)<!-- /fallback:buildstamp --></span></p>
+    <p class="status-line" id="status-line"><!-- fallback:status --><a href="index.html#call-card">3 locked calls</a> <span class="sep" aria-hidden="true">&middot;</span> next lock 16 December 2026 <span class="sep" aria-hidden="true">&middot;</span> 97 documents<!-- /fallback:status --> <span class="sep" aria-hidden="true">&middot;</span> <span id="build-stamp"><!-- fallback:buildstamp -->site built 7 December 2026 (<a href="https://github.com/jakefoulkes1/mpc-communication-index/commit/3d4a38d5041672abfd5146cc2278896bf4ae0f3a"><code>3d4a38d</code></a>)<!-- /fallback:buildstamp --></span></p>
   </header>
 
   <!-- In-page contents, generated from this page's own h2s by
@@ -72,7 +72,7 @@
   <section class="section" id="data">
     <h2>Data</h2>
     <p class="plain-summary">Every MPC minutes publication since
-    <!-- fig:corpus_start_month -->August 2015<!-- /fig:corpus_start_month --> &mdash; <!-- fig:corpus_n -->96<!-- /fig:corpus_n --> documents
+    <!-- fig:corpus_start_month -->August 2015<!-- /fig:corpus_start_month --> &mdash; <!-- fig:corpus_n -->97<!-- /fig:corpus_n --> documents
     &mdash; together with the Bank's voting record. Coverage is checked against the Bank's sitemap.</p>
 
     <details class="disclosure" open>
@@ -82,8 +82,8 @@
     <h3>Text corpus</h3>
     <p>Every Monetary Policy Summary and minutes publication of the Bank of England's
     Monetary Policy Committee from <!-- fig:corpus_start_month -->August 2015<!-- /fig:corpus_start_month --> to
-    <!-- fig:corpus_end_month -->September 2026<!-- /fig:corpus_end_month -->: <strong><!-- fig:corpus_n -->96<!-- /fig:corpus_n --> documents</strong>
-    &mdash; <!-- fig:corpus_regular -->94<!-- /fig:corpus_regular --> from the regular meeting cycle plus
+    <!-- fig:corpus_end_month -->November 2026<!-- /fig:corpus_end_month -->: <strong><!-- fig:corpus_n -->97<!-- /fig:corpus_n --> documents</strong>
+    &mdash; <!-- fig:corpus_regular -->95<!-- /fig:corpus_regular --> from the regular meeting cycle plus
     <!-- fig:corpus_specials -->2<!-- /fig:corpus_specials --> special (emergency) meetings, the
     10&nbsp;March and 19&nbsp;March 2020 Covid-19 decisions.
     <a class="ref" href="https://github.com/jakefoulkes1/mpc-communication-index/blob/main/DECISIONS.md#2026-07-11--corpus-audit-full-text-repair--special-meetings">Corpus audit</a>.</p>
@@ -99,7 +99,7 @@
     <a class="ref" href="https://github.com/jakefoulkes1/mpc-communication-index/blob/main/pipeline/scrape/era.py">Collection code</a>.</p>
     <p>Until August 2021 the Bank published the full minutes as a separate PDF, with only
     the summary on the HTML page; <!-- fig:corpus_pdf_reconstructed -->52<!-- /fig:corpus_pdf_reconstructed --> of the
-    <!-- fig:corpus_n -->96<!-- /fig:corpus_n --> documents were therefore reconstructed
+    <!-- fig:corpus_n -->97<!-- /fig:corpus_n --> documents were therefore reconstructed
     from the Bank's own PDF minutes, and every document records whether its text came
     from HTML or PDF. <a class="ref" href="https://github.com/jakefoulkes1/mpc-communication-index/blob/main/pipeline/scrape/backfill_pdf.py">PDF extraction code</a>.</p>
     <p>The corpus was reconciled against the Bank's own sitemap (zero missing, zero
@@ -130,26 +130,26 @@
   <section class="section" id="sample-sizes">
     <h2>Why the sample sizes differ</h2>
     <p>Each test uses a different set of meetings. The
-    <strong><!-- fig:corpus_n -->96<!-- /fig:corpus_n --></strong> documents cover every MPC
+    <strong><!-- fig:corpus_n -->97<!-- /fig:corpus_n --></strong> documents cover every MPC
     minutes publication from <!-- fig:corpus_start_month -->August 2015<!-- /fig:corpus_start_month --> to
-    <!-- fig:corpus_end_month -->September 2026<!-- /fig:corpus_end_month -->, including the two emergency
+    <!-- fig:corpus_end_month -->November 2026<!-- /fig:corpus_end_month -->, including the two emergency
     meetings of March 2020.</p>
     <ul>
-    <li><strong><!-- fig:n_evaluated -->64<!-- /fig:n_evaluated --> evaluated.</strong> The benchmark ladder scores only meetings from
+    <li><strong><!-- fig:n_evaluated -->65<!-- /fig:n_evaluated --> evaluated.</strong> The benchmark ladder scores only meetings from
     <!-- fig:eval_start -->1 January 2019<!-- /fig:eval_start --> onwards; everything earlier is training data for the expanding
-    window and is never scored. That leaves <!-- fig:n_evaluated -->64<!-- /fig:n_evaluated --> meetings inside the evaluation window.</li>
-    <li><strong><!-- fig:n_scheduled -->62<!-- /fig:n_scheduled --> scheduled.</strong> Of those <!-- fig:n_evaluated -->64<!-- /fig:n_evaluated -->, the
+    window and is never scored. That leaves <!-- fig:n_evaluated -->65<!-- /fig:n_evaluated --> meetings inside the evaluation window.</li>
+    <li><strong><!-- fig:n_scheduled -->63<!-- /fig:n_scheduled --> scheduled.</strong> Of those <!-- fig:n_evaluated -->65<!-- /fig:n_evaluated -->, the
     <!-- fig:n_specials -->2<!-- /fig:n_specials --> March 2020 emergency meetings
     are scored separately rather than blended in, because no call could have been locked
     for a meeting that had not yet been announced. The headline ladder figures are the
-    remaining <!-- fig:n_scheduled -->62<!-- /fig:n_scheduled -->.</li>
-    <li><strong><!-- fig:spec3_n -->93<!-- /fig:spec3_n --> in Spec&nbsp;3.</strong> The regression uses the whole corpus rather
+    remaining <!-- fig:n_scheduled -->63<!-- /fig:n_scheduled -->.</li>
+    <li><strong><!-- fig:spec3_n -->94<!-- /fig:spec3_n --> in Spec&nbsp;3.</strong> The regression uses the whole corpus rather
     than the 2019 window, and its dependent variable is the rate <em>surprise</em>. That
     drops the <!-- fig:n_specials -->2<!-- /fig:n_specials --> specials, and
     <!-- fig:corpus_start_month -->August 2015<!-- /fig:corpus_start_month --> as well &mdash; the first document in the corpus
-    has no preceding decision to measure a change from. <!-- fig:spec3_arithmetic -->96 &minus; 2 &minus; 1 = 93<!-- /fig:spec3_arithmetic -->.</li>
-    <li><strong><!-- fig:frag_n -->25<!-- /fig:frag_n --> in the fragility check.</strong> The post-hiking-cycle subsample is
-    those of the <!-- fig:spec3_n -->93<!-- /fig:spec3_n --> falling on or after <!-- fig:frag_start -->1 September 2023<!-- /fig:frag_start -->.</li>
+    has no preceding decision to measure a change from. <!-- fig:spec3_arithmetic -->97 &minus; 2 &minus; 1 = 94<!-- /fig:spec3_arithmetic -->.</li>
+    <li><strong><!-- fig:frag_n -->26<!-- /fig:frag_n --> in the fragility check.</strong> The post-hiking-cycle subsample is
+    those of the <!-- fig:spec3_n -->94<!-- /fig:spec3_n --> falling on or after <!-- fig:frag_start -->1 September 2023<!-- /fig:frag_start -->.</li>
     </ul>
     <p>The forecast comparison reserves earlier meetings for training. The regression
     instead uses the longer history to estimate a relationship.
@@ -242,7 +242,7 @@
     simplification &mdash; real market pricing can imply multi-directional or
     non-<!-- fig:move_bp -->25<!-- /fig:move_bp -->bp moves.
     <a class="ref" href="https://github.com/jakefoulkes1/mpc-communication-index/blob/main/DECISIONS.md#2026-07-11--market_probs-two-state-25bp-assumption">Move-size assumption</a>.</p>
-    <p><strong>Historical benchmark.</strong> For each of the <!-- fig:corpus_n -->96<!-- /fig:corpus_n --> meetings, the curve valuation
+    <p><strong>Historical benchmark.</strong> For each of the <!-- fig:corpus_n -->97<!-- /fig:corpus_n --> meetings, the curve valuation
     date is announcement &minus; <!-- fig:lock_date_offset_days -->2<!-- /fig:lock_date_offset_days --> calendar days, walked back day-by-day to the nearest
     available trading day (capped at <!-- fig:walk_back_cap_days -->10<!-- /fig:walk_back_cap_days --> days, else a hard stop; in practice zero
     walk-backs occurred).
@@ -291,13 +291,13 @@
     </ul>
     <p>Expanding window: for each evaluated meeting, models are fit on strictly prior
     meetings only, training from <!-- fig:corpus_start_month -->August 2015<!-- /fig:corpus_start_month -->; evaluation runs from
-    <!-- fig:eval_start -->1 January 2019<!-- /fig:eval_start --> (<!-- fig:n_evaluated -->64<!-- /fig:n_evaluated --> meetings). Outcomes are coded by sign only &mdash; {cut, hold, hike} &mdash;
+    <!-- fig:eval_start -->1 January 2019<!-- /fig:eval_start --> (<!-- fig:n_evaluated -->65<!-- /fig:n_evaluated --> meetings). Outcomes are coded by sign only &mdash; {cut, hold, hike} &mdash;
     with one shared classifier (the verb adjacent to &ldquo;Bank Rate&rdquo; in the
     decision text). An expanding window means the training history grows after each
     meeting; the model never trains on the decision it is about to predict.
     <a class="ref" href="https://github.com/jakefoulkes1/mpc-communication-index/blob/main/pipeline/ladder.py">Comparison code</a>;
     <a class="ref" href="https://github.com/jakefoulkes1/mpc-communication-index/blob/main/pipeline/decision_label.py">Decision classifier</a>.</p>
-    <p><strong>Scheduled-only rule.</strong> Headline scores use the <!-- fig:n_scheduled -->62<!-- /fig:n_scheduled --> scheduled
+    <p><strong>Scheduled-only rule.</strong> Headline scores use the <!-- fig:n_scheduled -->63<!-- /fig:n_scheduled --> scheduled
     meetings only: at lock time (2 business days before an announcement) nobody could
     have pre-registered a forecast for an emergency meeting not yet known to exist.
     The <!-- fig:n_specials -->2<!-- /fig:n_specials --> specials are scored separately as a robustness line, never blended in.
@@ -318,7 +318,7 @@
     examples, fewer than 2 outcome classes, or a non-converged fit (two-part check,
     including a degenerate-parameter guard) falls back to L1's probabilities and is
     recorded in the <a href="data/ladder_v1.json">forecast results</a> under <code>fallback_log</code> &mdash;
-    <!-- fig:l3_fallback_windows -->11<!-- /fig:l3_fallback_windows --> of <!-- fig:l3_windows -->64<!-- /fig:l3_windows --> L3 windows, all before the
+    <!-- fig:l3_fallback_windows -->11<!-- /fig:l3_fallback_windows --> of <!-- fig:l3_windows -->65<!-- /fig:l3_windows --> L3 windows, all before the
     sample's first cut in March 2020.
     <a class="ref" href="https://github.com/jakefoulkes1/mpc-communication-index/blob/main/pipeline/predict/ordered_logit.py">Model safeguards</a>.</p>
 
@@ -346,9 +346,9 @@
     <p><strong>Spec 3</strong>: OLS of the market surprise (actual minus market-implied
     rate change, basis points; <a href="data/surprises.csv">surprise data</a>) on the lagged tone
     index, Newey&ndash;West HAC standard errors with <!-- fig:nw_lags -->4<!-- /fig:nw_lags --> lags, on the
-    <!-- fig:spec3_n -->93<!-- /fig:spec3_n --> scheduled
+    <!-- fig:spec3_n -->94<!-- /fig:spec3_n --> scheduled
     meetings; also run with lagged skew added, and on a post-hiking-cycle fragility
-    subsample (from <!-- fig:frag_start -->1 September 2023<!-- /fig:frag_start -->, n=<!-- fig:frag_n -->25<!-- /fig:frag_n -->).
+    subsample (from <!-- fig:frag_start -->1 September 2023<!-- /fig:frag_start -->, n=<!-- fig:frag_n -->26<!-- /fig:frag_n -->).
     <strong>Spec 2</strong>: a
     likelihood-ratio test of whether adding the lagged index improves an ordered logit
     of the three-class decision over the market-implied change alone, with a
@@ -379,7 +379,7 @@
       <summary><span class="caret" aria-hidden="true"></span>More detail</summary>
       <div class="disclosure-body">
     <ul>
-      <li><strong>Sparse lexicon hits.</strong> Across the <!-- fig:corpus_n -->96<!-- /fig:corpus_n --> documents, the median
+      <li><strong>Sparse lexicon hits.</strong> Across the <!-- fig:corpus_n -->97<!-- /fig:corpus_n --> documents, the median
       number of A&amp;BG bigram hits per document (hawkish + dovish) is
       <strong><!-- fig:hits_median -->2<!-- /fig:hits_median --></strong>, with an interquartile range of <strong><!-- fig:hits_iqr -->2<!-- /fig:hits_iqr --></strong>
       (Q1&nbsp;=&nbsp;<!-- fig:hits_q1 -->1<!-- /fig:hits_q1 -->, Q3&nbsp;=&nbsp;<!-- fig:hits_q3 -->3<!-- /fig:hits_q3 -->; min <!-- fig:hits_min -->0<!-- /fig:hits_min -->,
@@ -413,13 +413,13 @@
       <li><strong>Retrospective design.</strong> A new dictionary inspired by these
       episodes would be exploratory on this historical sample, even with an expanding
       window. Untouched future locked outcomes are needed to assess it prospectively.</li>
-      <li><strong>Small n.</strong> <!-- fig:corpus_n -->96<!-- /fig:corpus_n --> documents in total;
-      <!-- fig:n_scheduled -->62<!-- /fig:n_scheduled --> scheduled meetings in the
-      ladder's evaluation window; <!-- fig:frag_n -->25<!-- /fig:frag_n --> in the fragility subsample.
+      <li><strong>Small n.</strong> <!-- fig:corpus_n -->97<!-- /fig:corpus_n --> documents in total;
+      <!-- fig:n_scheduled -->63<!-- /fig:n_scheduled --> scheduled meetings in the
+      ladder's evaluation window; <!-- fig:frag_n -->26<!-- /fig:frag_n --> in the fragility subsample.
       <a class="ref" href="#sample-sizes">Sample definitions</a>.</li>
       <li><strong>No significance test on the skill differential.</strong> Skill against L1 is
       a point value. Whether L3's negative skill is distinguishable from zero on
-      <!-- fig:n_scheduled -->62<!-- /fig:n_scheduled --> meetings has not been tested. A
+      <!-- fig:n_scheduled -->63<!-- /fig:n_scheduled --> meetings has not been tested. A
       Diebold&ndash;Mariano test on the Brier loss differential (L1 against L2, L3 and L4)
       has not been run. A draft analysis plan is awaiting author approval;
       it must be registered and versioned before analysis. The historical results
@@ -433,12 +433,12 @@
       <a class="ref" href="data/inference_v1.json">Published uncertainty measures</a>.</li>
       <li><strong>The two specifications disagree.</strong> Spec 3 (OLS on the
       continuous surprise) is nominally significant on the full sample
-      (p&nbsp;=&nbsp;<!-- fig:spec3_p -->0.0375<!-- /fig:spec3_p -->)
+      (p&nbsp;=&nbsp;<!-- fig:spec3_p -->0.0390<!-- /fig:spec3_p -->)
       but is not statistically distinguishable from zero in the smaller later sample
-      (p&nbsp;=&nbsp;<!-- fig:frag_p -->0.1777<!-- /fig:frag_p -->). The later estimate has the same sign;
+      (p&nbsp;=&nbsp;<!-- fig:frag_p -->0.1852<!-- /fig:frag_p -->). The later estimate has the same sign;
       these overlapping samples are not an independent replication test. Spec 2 (ordered
       logit on the discrete decision) finds no statistically significant improvement
-      (p&nbsp;=&nbsp;<!-- fig:spec2_p -->0.4997<!-- /fig:spec2_p -->). Both are reported.
+      (p&nbsp;=&nbsp;<!-- fig:spec2_p -->0.5061<!-- /fig:spec2_p -->). Both are reported.
       <a class="ref" href="data/inference_v1.json">Both statistical tests</a>.</li>
     </ul>
       </div>

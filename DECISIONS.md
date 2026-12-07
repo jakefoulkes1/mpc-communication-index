@@ -3884,3 +3884,80 @@ is one row in the site layer's `LOCK_DATE_OVERRIDES`.
 - The November outcome was re-checked on 7 December against the Bank's
   page: 8–1 to raise Bank Rate by 0.25pp to 4%, Mann preferring 0.5pp. The
   2026-11-24 scores were recomputed and match. No new scoring entry.
+
+## 2026-12-07 — November ingest: corpus to 97, results republished
+
+Routine ingest. **No methodology changed**: the lexicon, the scoring rules,
+the ladder specifications and the inference specifications are untouched,
+and all three lock files are byte-identical to `main`. What changed is the
+sample the frozen methods run over. Numbers shown to the author before
+publication.
+
+- **Where it ran.** `bankofengland.co.uk` was not reachable from the
+  assistant's environment, so every fetch and numerical rebuild ran on the
+  author's Mac in the project `.venv` (Python 3.12.4), from one script
+  (`ingest-november.sh`, not committed). A Linux run of the same pinned
+  packages reproduced the ladder's headline scores but not its unrounded
+  per-meeting L2 probabilities (differences near 1e-9), and not
+  `og-image.png`; running there would have rewritten historical rows.
+- **Scraped `2026-11-minutes.txt`** (meeting ending 4 November, announced
+  5 November) with `pipeline.scrape.minutes 2026 november`, the per-month
+  function, not the full era run, for the reason given on 2026-10-05.
+  `backfill_pdf` recorded `source_kind: html` and fetched nothing. Its dry
+  check first ran over every text file and stopped on
+  `2020-03-19-special-minutes.txt`, which `backfill_pdf` never considers;
+  it now uses `backfill_pdf`'s own filename rule. `data/raw/` was compared
+  with a pre-ingest copy: before the stop, only the November text and HTML
+  had been added.
+- **4,620 words.** Minute paragraphs run 1-25 without a gap or repeat, the
+  vote sentence appears once, and the text ends on the full membership list
+  (nine members, Treasury representative). Page furniture is the same size
+  as September's. A Monetary Policy Report month, comparable to November
+  2025 (21 paragraphs). No HARD STOP.
+- **Every rebuild diffed, all purely additive**: `index.json` 96 -> 97,
+  0 existing documents changed; `votes.csv` 96 -> 97 meetings, 860 -> 869
+  rows, 0 existing rows changed (eight members at 4.00%, Mann at 4.25%);
+  `market_history.csv` 96 -> 97 and `surprises.csv` 93 -> 94, 0 existing
+  rows changed; the ladder's per-meeting rows 64 -> 65, 0 existing rows
+  changed, fallback log unchanged.
+  `test_corpus_and_voting_record_dates_match_one_to_one_within_tolerance`
+  passes.
+- **The benchmark's November row is not the lock's m0.** `market_history`
+  gives p_hike 0.9273 from the curve valued 3 November (SONIA 3.7342). The
+  lock recorded 0.8955 from the 30 October curve (SONIA 3.7348), the latest
+  published at 09:37 on 3 November. Two documented paths, as in September.
+- **November's A&BG reading is 1.4286, hawkish.** 7 hits, 5 hawkish and
+  2 dovish, above the corpus Q3 of 3. Trailing four-document mean 1.1786
+  over the four preceding documents (the inspector's convention), 1.2857
+  including November (the lock files' convention; `index_stats()` now
+  returns this). Two hits come from one sentence describing a move from a
+  "low inflation" to a "high inflation" regime, one of each sign. The
+  dovish "weaker inflation" fires on a sentence arguing that, without
+  evidence of weaker inflation pressures, a further rise is likely.
+  Recorded as observation; the interpretation is the episode's.
+- **Results republished on 97 documents. The finding is unchanged - no
+  text-augmented model beats market pricing.** n_scheduled 62 -> 63.
+  L1 Brier 0.0904 -> 0.0891. Skill vs L1: L2 −0.0841 -> −0.0909,
+  L3 −0.6250 -> −0.6285, L4 −0.7611 -> −0.7980. Specials unchanged.
+- **Spec 3 does not cross 0.05**: n 93 -> 94, p **0.0375 -> 0.0390**,
+  moving less significant. The skew-controlled variant moves 0.0477 ->
+  **0.0486**, 0.0014 short of the line. Spec 2 stays null (0.4997 ->
+  0.5061). Fragility subsample n 25 -> 26, p 0.1777 -> 0.1852; its Spec 2
+  fits still do not converge.
+- **Lexicon sparsity unchanged on 97**: median 2, Q1 1, Q3 3, min 0, max 12.
+- **`site_context.json` rebuilt**: curve 4 December, SONIA 3.9860% dated
+  3 December, two-year gilt 4.6928% dated 4 December. The panel keeps its
+  archived label and hidden state. Its implied path reads +16.51bp for
+  17 December (hold 0.34 / hike 0.66): a context read on a 4 December
+  curve, not m0 and not a call.
+- **Regenerated, not hand-edited**: index.html, methodology.html,
+  episodes.html, README.md through `build_fallbacks`; `og-image.png` from
+  the 97-document series, on the Mac.
+- **Not rebuilt, deliberately, as in August and October**:
+  `member_behaviour_v1.json`, `validation_v1.json`.
+- **Stamp format.** The December-preparation stamp (`cff2196`) was made on
+  Linux git 2.34, which writes `%cI` as `+00:00`; the Mac's git writes `Z`,
+  so `test_build_info_stamp_fields_agree_with_the_named_commit` failed on
+  the Mac (274 passed, 1 failed), as it would for the 2026-11-24 stamp.
+  Every other test passed on the regenerated pages. Stamps are made on the
+  Mac from here on; this entry's stamp supersedes `cff2196`'s.

@@ -12,8 +12,8 @@ Does the tone of the Bank of England Monetary Policy Committee's published
 minutes carry information about the next Bank Rate decision beyond what
 financial markets already price into the OIS/SONIA curve? Every MPC minutes
 document from <!-- fig:corpus_start_month -->August 2015<!-- /fig:corpus_start_month --> to
-<!-- fig:corpus_end_month -->September 2026<!-- /fig:corpus_end_month -->
-(<!-- fig:corpus_n -->96<!-- /fig:corpus_n --> documents) is scored with the
+<!-- fig:corpus_end_month -->November 2026<!-- /fig:corpus_end_month -->
+(<!-- fig:corpus_n -->97<!-- /fig:corpus_n --> documents) is scored with the
 Apel & Blix Grimaldi (2012) hawkish/dovish dictionary, adapting its method
 to English-language Bank of England minutes. The benchmark is an OIS-based
 proxy: a two-state probability mapping of the Bank's published forward curve.
@@ -73,7 +73,7 @@ to 2, p-values to 4.
 
 **Benchmark ladder** — scheduled meetings only, expanding-window evaluation
 from <!-- fig:eval_start -->1 January 2019<!-- /fig:eval_start -->
-(<!-- fig:n_scheduled -->62<!-- /fig:n_scheduled --> meetings; the
+(<!-- fig:n_scheduled -->63<!-- /fig:n_scheduled --> meetings; the
 <!-- fig:n_specials -->2<!-- /fig:n_specials --> March 2020 emergency meetings
 are reported separately in the JSON as a robustness line). Lower Brier / log
 score is better; positive skill vs L1 would mean beating the market.
@@ -81,17 +81,17 @@ score is better; positive skill vs L1 would mean beating the market.
 <!-- fallback:readme_ladder -->
 | Model | Description | Mean Brier | Mean log score | Skill vs L1 | n |
 |---|---|---|---|---|---|
-| L0 | always hold | 0.6452 | 6.6849 | — | 62 |
-| L1 | market-only (OIS-implied, two-state ±25bp) | 0.0904 | 0.1470 | reference | 62 |
-| L2 | ordered logit on the market-implied change | 0.0980 | 0.1660 | −0.0841 | 62 |
-| L3 | L2 + lagged tone index + lagged vote skew | 0.1469 | 0.2599 | −0.6250 | 62 |
-| L4 | member-level transition simulation, blended with market | 0.1592 | 0.2553 | −0.7611 | 62 |
+| L0 | always hold | 0.6667 | 6.9078 | — | 63 |
+| L1 | market-only (OIS-implied, two-state ±25bp) | 0.0891 | 0.1458 | reference | 63 |
+| L2 | ordered logit on the market-implied change | 0.0972 | 0.1660 | −0.0909 | 63 |
+| L3 | L2 + lagged tone index + lagged vote skew | 0.1451 | 0.2581 | −0.6285 | 63 |
+| L4 | member-level transition simulation, blended with market | 0.1602 | 0.2576 | −0.7980 | 63 |
 <!-- /fallback:readme_ladder -->
 
 No model that adds the tone index beats the market-only benchmark (L1) in
 this backtest.
 
-**Spec 3** — <!-- fallback:readme_spec3 -->Regressing each meeting's market surprise on the *previous* meeting's index (OLS, Newey–West standard errors, 4 lags, n=93 scheduled meetings): coefficient **−2.08** (t = −2.08, **p = 0.0375**). On the post-hiking-cycle subsample (from 1 September 2023, n=25) the estimate has the same sign but is not statistically distinguishable from zero: coefficient −2.97 (t = −1.35, p = 0.1777). Spec 2, an ordered-logit likelihood-ratio test on the discrete decision, finds no statistically significant improvement: LR = 0.4556, p = 0.4997. Coefficients and t-statistics are rounded to 2 decimal places and p-values to 4; full precision is in `data/inference_v1.json`.<!-- /fallback:readme_spec3 -->
+**Spec 3** — <!-- fallback:readme_spec3 -->Regressing each meeting's market surprise on the *previous* meeting's index (OLS, Newey–West standard errors, 4 lags, n=94 scheduled meetings): coefficient **−2.06** (t = −2.06, **p = 0.0390**). On the post-hiking-cycle subsample (from 1 September 2023, n=26) the estimate has the same sign but is not statistically distinguishable from zero: coefficient −2.88 (t = −1.32, p = 0.1852). Spec 2, an ordered-logit likelihood-ratio test on the discrete decision, finds no statistically significant improvement: LR = 0.4421, p = 0.5061. Coefficients and t-statistics are rounded to 2 decimal places and p-values to 4; full precision is in `data/inference_v1.json`.<!-- /fallback:readme_spec3 -->
 The two specifications disagree; both are reported.
 
 <!-- fallback:readme_lock -->**Latest pre-registered lock: 3 November 2026, 09:37:31 UTC, for the 5 November 2026 announcement** (tag `lock-2026-11`). Locked calls so far: 3. Next lock: 16 December 2026, for the 17 December 2026 announcement.<!-- /fallback:readme_lock -->

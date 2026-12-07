@@ -1,38 +1,38 @@
 {
   "schema": "ladder-v1",
   "eval_start": "2019-01-01",
-  "n_meetings": 64,
-  "n_scheduled": 62,
+  "n_meetings": 65,
+  "n_scheduled": 63,
   "n_specials": 2,
   "log_score_probability_clip": 1e-09,
   "headline_scores_scheduled_only": {
     "L0": {
-      "mean_brier": 0.6452,
-      "mean_log_score": 6.6849,
-      "n": 62
+      "mean_brier": 0.6667,
+      "mean_log_score": 6.9078,
+      "n": 63
     },
     "L1": {
-      "mean_brier": 0.0904,
-      "mean_log_score": 0.147,
-      "n": 62
+      "mean_brier": 0.0891,
+      "mean_log_score": 0.1458,
+      "n": 63
     },
     "L2": {
-      "mean_brier": 0.098,
+      "mean_brier": 0.0972,
       "mean_log_score": 0.166,
-      "n": 62,
-      "skill_vs_l1": -0.0841
+      "n": 63,
+      "skill_vs_l1": -0.0909
     },
     "L3": {
-      "mean_brier": 0.1469,
-      "mean_log_score": 0.2599,
-      "n": 62,
-      "skill_vs_l1": -0.625
+      "mean_brier": 0.1451,
+      "mean_log_score": 0.2581,
+      "n": 63,
+      "skill_vs_l1": -0.6285
     },
     "L4": {
-      "mean_brier": 0.1592,
-      "mean_log_score": 0.2553,
-      "n": 62,
-      "skill_vs_l1": -0.7611
+      "mean_brier": 0.1602,
+      "mean_log_score": 0.2576,
+      "n": 63,
+      "skill_vs_l1": -0.798
     }
   },
   "specials_robustness_scores": {
@@ -2188,6 +2188,39 @@
           "p_cut": 0.0,
           "p_hold": 0.9544,
           "p_hike": 0.0456
+        }
+      }
+    },
+    {
+      "doc_id": "minutes-2026-11",
+      "date": "2026-11-05",
+      "scheduled": true,
+      "actual": "hike",
+      "predictions": {
+        "L0": {
+          "p_cut": 0.0,
+          "p_hold": 1.0,
+          "p_hike": 0.0
+        },
+        "L1": {
+          "p_cut": 0.0,
+          "p_hold": 0.0727,
+          "p_hike": 0.9273
+        },
+        "L2": {
+          "p_cut": 1.4191875662228837e-05,
+          "p_hold": 0.15062702305318829,
+          "p_hike": 0.8493587850711495
+        },
+        "L3": {
+          "p_cut": 1.0496139499265196e-05,
+          "p_hold": 0.1322432720258075,
+          "p_hike": 0.8677462318346932
+        },
+        "L4": {
+          "p_cut": 0.0,
+          "p_hold": 0.3323,
+          "p_hike": 0.6677
         }
       }
     }

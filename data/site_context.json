@@ -1,35 +1,35 @@
 {
   "schema": "site-context-v1",
-  "generated_utc": "2026-11-02T15:16:58+00:00",
+  "generated_utc": "2026-12-07T21:24:12+00:00",
   "context_not_model_inputs": true,
   "disclaimer": "Context, not model inputs. These series are shown for orientation only; none of them feed the A&BG communication index, the market benchmark, or any locked call.",
   "ois_path": {
-    "curve_as_of": "2026-10-30",
-    "sonia_as_of": "2026-10-29",
-    "sonia_pct": 3.7352,
+    "curve_as_of": "2026-12-04",
+    "sonia_as_of": "2026-12-03",
+    "sonia_pct": 3.986,
     "assumed_move_bp": 25.0,
     "lock_offset_days": 3,
     "meetings": [
       {
-        "meeting_date": "2026-11-05",
-        "forward_rate_pct": 3.9587,
-        "implied_change_bp": 22.35,
+        "meeting_date": "2026-12-17",
+        "forward_rate_pct": 4.1511,
+        "implied_change_bp": 16.51,
         "p_cut": 0.0,
-        "p_hold": 0.1061,
-        "p_hike": 0.8939
+        "p_hold": 0.3396,
+        "p_hike": 0.6604
       },
       {
-        "meeting_date": "2026-12-17",
-        "forward_rate_pct": 4.0179,
-        "implied_change_bp": 28.27,
+        "meeting_date": "2027-02-04",
+        "forward_rate_pct": 4.2871,
+        "implied_change_bp": 30.11,
         "p_cut": 0.0,
         "p_hold": 0.0,
         "p_hike": 1.0
       },
       {
-        "meeting_date": "2027-02-04",
-        "forward_rate_pct": 4.1833,
-        "implied_change_bp": 44.81,
+        "meeting_date": "2027-03-18",
+        "forward_rate_pct": 4.4409,
+        "implied_change_bp": 45.49,
         "p_cut": 0.0,
         "p_hold": 0.0,
         "p_hike": 1.0
@@ -422,116 +422,20 @@
       {
         "date": "2026-09-17",
         "rate_pct": 3.75
+      },
+      {
+        "date": "2026-11-05",
+        "rate_pct": 4.0
       }
     ]
   },
   "gilt_2y": {
     "label": "2-year nominal gilt yield",
     "source": "Bank of England GLC Nominal curve, '3. spot, short end', 24-month point",
-    "as_of": "2026-10-30",
-    "latest_pct": 4.6775,
+    "as_of": "2026-12-04",
+    "latest_pct": 4.6928,
     "window_months": 12,
     "sparkline": [
-      {
-        "date": "2025-10-30",
-        "yield_pct": 3.6446
-      },
-      {
-        "date": "2025-10-31",
-        "yield_pct": 3.6335
-      },
-      {
-        "date": "2025-11-03",
-        "yield_pct": 3.6609
-      },
-      {
-        "date": "2025-11-04",
-        "yield_pct": 3.6355
-      },
-      {
-        "date": "2025-11-05",
-        "yield_pct": 3.6784
-      },
-      {
-        "date": "2025-11-06",
-        "yield_pct": 3.6544
-      },
-      {
-        "date": "2025-11-07",
-        "yield_pct": 3.6644
-      },
-      {
-        "date": "2025-11-10",
-        "yield_pct": 3.6722
-      },
-      {
-        "date": "2025-11-11",
-        "yield_pct": 3.598
-      },
-      {
-        "date": "2025-11-12",
-        "yield_pct": 3.6072
-      },
-      {
-        "date": "2025-11-13",
-        "yield_pct": 3.6332
-      },
-      {
-        "date": "2025-11-14",
-        "yield_pct": 3.7117
-      },
-      {
-        "date": "2025-11-17",
-        "yield_pct": 3.6778
-      },
-      {
-        "date": "2025-11-18",
-        "yield_pct": 3.6708
-      },
-      {
-        "date": "2025-11-19",
-        "yield_pct": 3.6872
-      },
-      {
-        "date": "2025-11-20",
-        "yield_pct": 3.6687
-      },
-      {
-        "date": "2025-11-21",
-        "yield_pct": 3.646
-      },
-      {
-        "date": "2025-11-24",
-        "yield_pct": 3.6705
-      },
-      {
-        "date": "2025-11-25",
-        "yield_pct": 3.6317
-      },
-      {
-        "date": "2025-11-26",
-        "yield_pct": 3.6006
-      },
-      {
-        "date": "2025-11-27",
-        "yield_pct": 3.6293
-      },
-      {
-        "date": "2025-11-28",
-        "yield_pct": 3.6177
-      },
-      {
-        "date": "2025-12-01",
-        "yield_pct": 3.622
-      },
-      {
-        "date": "2025-12-02",
-        "yield_pct": 3.6177
-      },
-      {
-        "date": "2025-12-03",
-        "yield_pct": 3.6078
-      },
       {
         "date": "2025-12-04",
         "yield_pct": 3.5972
@@ -1447,6 +1351,106 @@
       {
         "date": "2026-10-30",
         "yield_pct": 4.6775
+      },
+      {
+        "date": "2026-11-02",
+        "yield_pct": 4.6159
+      },
+      {
+        "date": "2026-11-03",
+        "yield_pct": 4.6436
+      },
+      {
+        "date": "2026-11-04",
+        "yield_pct": 4.5785
+      },
+      {
+        "date": "2026-11-05",
+        "yield_pct": 4.5697
+      },
+      {
+        "date": "2026-11-06",
+        "yield_pct": 4.5661
+      },
+      {
+        "date": "2026-11-09",
+        "yield_pct": 4.5569
+      },
+      {
+        "date": "2026-11-10",
+        "yield_pct": 4.6624
+      },
+      {
+        "date": "2026-11-11",
+        "yield_pct": 4.7113
+      },
+      {
+        "date": "2026-11-12",
+        "yield_pct": 4.7395
+      },
+      {
+        "date": "2026-11-13",
+        "yield_pct": 4.7431
+      },
+      {
+        "date": "2026-11-16",
+        "yield_pct": 4.7712
+      },
+      {
+        "date": "2026-11-17",
+        "yield_pct": 4.7857
+      },
+      {
+        "date": "2026-11-18",
+        "yield_pct": 4.7137
+      },
+      {
+        "date": "2026-11-19",
+        "yield_pct": 4.7347
+      },
+      {
+        "date": "2026-11-20",
+        "yield_pct": 4.6626
+      },
+      {
+        "date": "2026-11-23",
+        "yield_pct": 4.68
+      },
+      {
+        "date": "2026-11-24",
+        "yield_pct": 4.6578
+      },
+      {
+        "date": "2026-11-25",
+        "yield_pct": 4.6093
+      },
+      {
+        "date": "2026-11-26",
+        "yield_pct": 4.6605
+      },
+      {
+        "date": "2026-11-27",
+        "yield_pct": 4.6666
+      },
+      {
+        "date": "2026-11-30",
+        "yield_pct": 4.6773
+      },
+      {
+        "date": "2026-12-01",
+        "yield_pct": 4.7219
+      },
+      {
+        "date": "2026-12-02",
+        "yield_pct": 4.7208
+      },
+      {
+        "date": "2026-12-03",
+        "yield_pct": 4.7274
+      },
+      {
+        "date": "2026-12-04",
+        "yield_pct": 4.6928
       }
     ]
   },
