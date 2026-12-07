@@ -26,9 +26,10 @@ July, September or November lock files.
 - **Move size.** m0 assumes a ±25bp move. In November Mann voted for 50bp.
   If the curve implies more than 25bp, m0's hike probability clips at 1.
   Report `implied_change_bp`; do not adjust it.
-- **Vote counting.** Register, with the vote distribution, that a vote for
-  any increase counts as a vote for a hike. November's scoring counted
-  Mann's 50bp vote that way; it was not stated in advance.
+- **Vote-split bins: settled 7 December** (DECISIONS.md 2026-12-07). Six
+  bins: 0–2, 3, 4, 5–6, 7–8, 9 votes for a hike. A vote for any increase,
+  whatever its size, counts once. The hike-side bins sum to the hike
+  probability. Jake supplies all six probabilities at the lock.
 - **File encoding.** `lock.py` writes escaped JSON. November's rationale was
   saved as raw UTF-8, so the scorer's rewrite touched it (24 November
   entry). Fill `point_call` and `rationale` with
@@ -47,8 +48,8 @@ git pull --ff-only
 git log --oneline origin/main..HEAD
 ```
 
-Any preparation records (vote distribution, vote-counting rule) must be
-committed, stamped and pushed before the lock commit. Run the full suite:
+Any further preparation records must be committed, stamped and pushed
+before the lock commit. The vote-split bins are already registered. Run the full suite:
 
 ```bash
 .venv/bin/python -m pytest -q

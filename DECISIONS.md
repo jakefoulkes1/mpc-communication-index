@@ -3961,3 +3961,61 @@ publication.
   the Mac (274 passed, 1 failed), as it would for the 2026-11-24 stamp.
   Every other test passed on the regenerated pages. Stamps are made on the
   Mac from here on; this entry's stamp supersedes `cff2196`'s.
+
+## 2026-12-07 — December vote-split bins: the hike side resolved; a vote for any increase counts once
+
+Written before the December lock, at the author's instruction. It settles
+the first point `LOCKDAY-2026-12.md` left open. No science module, schema,
+data file, lock file or site surface changes. The author's probabilities for
+these bins are fixed at the lock, not here.
+
+### Why the bins change
+
+- The September bins (0–2, 3, 4, 5 or more) were built for a Committee
+  holding against a hawkish minority. When a rise is the central case,
+  every split that produces one falls in the single top bin. The
+  2026-11-03 entry said in advance that the bin could not separate a
+  five-to-four rise from seven to two. November showed the other half:
+  the 7–2 point forecast and the realised nine votes to raise scored as
+  one outcome (2026-11-24 entry; the November episode).
+
+### The December bins
+
+| Votes for a hike | Bin |
+|---|---|
+| 0–2 | unchanged |
+| 3 | unchanged |
+| 4 | unchanged |
+| 5–6 | new: a narrow majority to raise |
+| 7–8 | new: a majority to raise with one or two members against |
+| 9 | new: every member votes to raise |
+
+- The hold side is unchanged, so its bins stay comparable with September
+  and November. The old top bin is split in three, which separates the
+  splits November could not.
+- **Coherence, as in November**: the three hike-side bins sum to the
+  author's hike probability, and the three hold-side bins to the hold and
+  cut probabilities together. A majority for an increase is a rise, so the
+  two distributions cannot contradict each other.
+
+### How a vote counts
+
+- **A vote for a hike is a vote for any increase in Bank Rate, whatever its
+  size.** A member preferring 0.5 percentage points, or more, counts once,
+  exactly as a member preferring 0.25. This is the rule November's scoring
+  applied to Mann without having stated it; it is now stated before the
+  lock. A vote to hold or to cut is not a vote for a hike.
+- The count is of members voting, as the minutes record them.
+- **Size is not scored.** The decision distribution stays cut / hold / hike,
+  and `score_outcomes` already classifies any increase as a hike. m0
+  assumes a ±25bp move and cannot express a larger one. Whether a vote was
+  for 0.25 or 0.5 is assessed in the episode, against the point forecast,
+  not in either score.
+
+### Scoring
+
+- Unchanged in form: the sum of squared errors across the bins, and the
+  log score of the realised bin, by hand, as registered on 2026-09-16.
+- With six bins rather than four, a December vote score is not directly
+  comparable with the four-bin scores of September (0.3400) and November
+  (0.0171). Scores stand meeting by meeting.
