@@ -3838,3 +3838,49 @@ no science module, no schema, no code.
   `site_context.json` are not rebuilt. Corpus stays at 96 documents. The
   stat strip's Bank Rate (3.75%) is generated from the corpus and will
   correct itself at the ingest; it is not hand-edited.
+
+## 2026-12-07 — December lock moves to announcement-minus-one; December runbook
+
+Written before the December lock, in the commit that adds its runbook. No
+science module, schema, data file or lock file changes. The only code change
+is one row in the site layer's `LOCK_DATE_OVERRIDES`.
+
+### The lock date moves from 15 to 16 December
+
+- The December lock is taken on **Wednesday 16 December 2026**, after
+  07:00 GMT, one day before the 17 December announcement. The author chose
+  this on 7 December so the call can use November CPI, which the ONS
+  publishes at 07:00 GMT on 16 December. The announcement-minus-two
+  convention would put the lock on 15 December, before that release. This
+  repeats September's deviation (2026-09-16 entry), for the same reason.
+  The tag must be public before 12:00 GMT on 17 December.
+- The UK labour market release (07:00 GMT, 15 December) precedes both dates.
+- `pipeline/site_figures.py` gains `"2026-12-17": "2026-12-16"` in
+  `LOCK_DATE_OVERRIDES`. The status line, the pending track row and the
+  README lock line were regenerated through `build_fallbacks` and now read
+  16 December; nothing generated was edited by hand.
+  `test_status_and_pending.py` asserts the override.
+  `build_market_history.py` and every historical lock date are untouched.
+
+### The runbook
+
+- `LOCKDAY-2026-12.md` follows November's. It flags three points for the
+  author to settle before the lock:
+  1. whether a vote for any increase counts as a vote for a hike in the
+     vote-split bins. November's scoring counted Mann's 0.5pp vote that way
+     without having said so in advance;
+  2. writing the rationale as escaped JSON, so the scorer's later rewrite
+     touches `outcome` and `scores` only (2026-11-24 entry);
+  3. m0 assumes a ±25bp move and clips at 1 if the curve implies more.
+
+### Repository state on 7 December, for provenance
+
+- The local copy was two commits behind `origin/main` (the 2026-11-24
+  outcome commits) and held uncommitted presentation work from 3 November.
+  That work is parked, unpublished, on the local branch
+  `presentation-2026-11-03` (`4200f35`); `main` fast-forwarded to
+  `d438ef4`. The 3 November entry "Research website presentation and
+  application brief" is on that branch only, not on `main`.
+- The November outcome was re-checked on 7 December against the Bank's
+  page: 8–1 to raise Bank Rate by 0.25pp to 4%, Mann preferring 0.5pp. The
+  2026-11-24 scores were recomputed and match. No new scoring entry.

@@ -179,6 +179,9 @@ LOCK_DATE_OVERRIDES = {
     # DECISIONS.md 2026-09-16: announcement-minus-one, so the call can use
     # the August CPI release published 07:00 BST on 16 September.
     "2026-09-17": "2026-09-16",
+    # DECISIONS.md 2026-12-07: announcement-minus-one, so the call can use
+    # the November CPI release published 07:00 GMT on 16 December.
+    "2026-12-17": "2026-12-16",
 }
 
 
