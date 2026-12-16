@@ -141,6 +141,34 @@
       },
       "outcome": null,
       "brier_m0": null
+    },
+    {
+      "filename": "lock-2026-12.json",
+      "kind": "locked",
+      "meeting_announcement": "2026-12-17",
+      "lock_timestamp": "2026-12-16T20:26:34+00:00",
+      "point_call": "hike",
+      "m0_market_only": {
+        "p_cut": 0.0,
+        "p_hold": 0.1902,
+        "p_hike": 0.8098
+      },
+      "outcome": null,
+      "brier_m0": null
+    },
+    {
+      "filename": "rehearsal-2026-12-16.json",
+      "kind": "rehearsal",
+      "meeting_announcement": "2026-12-17",
+      "lock_timestamp": "2026-12-16T20:22:53+00:00",
+      "point_call": null,
+      "m0_market_only": {
+        "p_cut": 0.0,
+        "p_hold": 0.1902,
+        "p_hike": 0.8098
+      },
+      "outcome": null,
+      "brier_m0": null
     }
   ]
 }

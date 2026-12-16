@@ -1,0 +1,31 @@
+{
+  "schema": "prediction-v1",
+  "meeting_announcement": "2026-12-17",
+  "lock_timestamp": "2026-12-16T20:26:34+00:00",
+  "code_version": "0790ebbac0a2aea9ffdf4f665c5c220edc37c7be",
+  "input_hashes": {
+    "corpus_index_json_sha256": "db65b16b6fcf0284fdc1bbdcf81f45f752e1488b5785c1d57d0e6b8fe4462589",
+    "ois_snapshot_sha256": "6c8a1afbf9010866d6315253a64c31df97e64960ed8596f4c13b509c29e076c2"
+  },
+  "m0_market_only": {
+    "meeting_date": "2026-12-17",
+    "curve_as_of": "2026-12-15",
+    "sonia_as_of": "2026-12-14",
+    "forward_rate_pct": 4.1886,
+    "sonia_pct": 3.9862,
+    "assumed_move_bp": 25.0,
+    "lock_offset_days": 3,
+    "implied_change_bp": 20.24,
+    "p_hike": 0.8098,
+    "p_hold": 0.1902,
+    "p_cut": 0.0
+  },
+  "index_current": 1.4286,
+  "index_current_doc_id": "minutes-2026-11",
+  "index_trailing_mean": 1.2857,
+  "index_trailing_n": 4,
+  "point_call": "hike",
+  "rationale": "Raise Bank Rate by 25bp to 4.25%. My probability of a hike is 80.98%, the same as m0, with 19.02% on hold and zero on a cut. As in November, I have not shaded the market probability. The communication index stays out of the call: L3 scores \u22120.6285 against the market-only benchmark and Spec 2 returns p = 0.5061. The index reads 1.429 against a trailing four-document mean of 1.286, hawkish and pointing the same way as the curve, but the project has not shown that using it improves the forecast.\n\nNovember\u2019s reading of the curve carries over. The meeting-plus-three read still clips to the first one-month node, which now falls around 14 January, after this decision and before February\u2019s. A December hike belongs in that price. The first four forwards are 4.1886%, 4.2734%, 4.3544% and 4.4264%, and the implied change of 20.24bp sits inside m0\u2019s 25bp assumption. The curve is dated 15 December, the day before November CPI. Headline CPI held at 3.6%, core at 2.8% and services at 3.7%; motor fuels fell, and food rose to 1.5% from 0.9%. I have no consensus figure, so I cannot say which way that surprised, and it is no reason to move the number.\n\nMost of the Committee set its December condition in November. Greene expected further rises, and Pill more tightening \u2018including in the near term\u2019. Lombardelli repeated on 10 November that, absent evidence of weaker inflation pressures, there was likely a case for another rise soon. Bailey could see the argument for one without news that softened the inflation risks. The data since are mixed rather than weaker. Regular pay growth slowed to 3.4% in August\u2013October from 3.6%, and private-sector growth to 3.0% from 3.1%, though the ONS now flags a possible understatement of around 0.2 points this year. Unemployment fell to 4.7%. Firms\u2019 year-ahead CPI expectations rose to 3.5%, while their expected wage growth held at 3.4%. My judgement is that this is not the softening Bailey asked for, and that the four who signalled another rise have not seen the weaker pressures that would make them wait.\n\nThe vote split is called at 6\u20133: Bailey, Lombardelli and Ramsden join Greene, Mann and Pill, with Breeden, Dhingra and Taylor holding. Ramsden had become less confident in domestic disinflation and the degree of slack, and little since argues otherwise. Taylor called November\u2019s rise a \u2018one-for-now\u2019 insurance hike. Dhingra\u2019s condition for keeping Bank Rate higher was a recovery in pricing power with mutually reinforcing wage and price pressures; firms\u2019 price expectations are flat at 3.8%. Breeden said on 1 December that a further rise was \u2018in play but not assured\u2019 and that she saw no evidence the Committee was behind the curve. Mann counts as one vote to raise whether she prefers 0.25 or 0.5 points. Twice my split has undercounted members moving towards tightening, so I put almost as much weight on seven or eight votes as on five or six. If Breeden judges that waiting risks expectations drifting, the reason she gave for her November vote, it is 7\u20132. A hold would mean Bailey took the flat CPI print and slower pay as the softening he asked for, leaving the four who had signalled another rise outvoted.\n\nThe author delegated this call and its distributions to Claude on 16 December 2026, as recorded in DECISIONS.md.",
+  "outcome": null,
+  "scores": null
+}
