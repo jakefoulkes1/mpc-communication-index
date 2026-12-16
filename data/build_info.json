@@ -1,9 +1,9 @@
 {
   "schema": "build-info-v1",
-  "last_commit_sha": "e917c003893626256affab2bb6234eb5aec83bd9",
-  "last_commit_short_sha": "e917c00",
-  "last_commit_iso": "2026-12-07T22:34:09Z",
-  "last_commit_subject": "Register December vote-split bins and the half-point counting rule",
-  "generated_utc": "2026-12-07T22:34:09+00:00",
+  "last_commit_sha": "9fcc17e34301e31622010d370df1022d95f67ac6",
+  "last_commit_short_sha": "9fcc17e",
+  "last_commit_iso": "2026-12-16T20:26:02+00:00",
+  "last_commit_subject": "Register the delegated December call and verify lock sources",
+  "generated_utc": "2026-12-16T20:26:05+00:00",
   "note": "Written by pipeline/build_build_info.py from git log -1 at the time it ran. Not a claim about the data's vintage - data/index.json carries its own generated_utc."
 }
