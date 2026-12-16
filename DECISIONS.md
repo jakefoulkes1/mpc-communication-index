@@ -4019,3 +4019,82 @@ these bins are fixed at the lock, not here.
 - With six bins rather than four, a December vote score is not directly
   comparable with the four-bin scores of September (0.3400) and November
   (0.0171). Scores stand meeting by meeting.
+
+## 2026-12-16 — December pre-lock records: a delegated call, unshaded, and the six-bin vote split
+
+Recorded before the December lock. No science-layer code, schema, data file
+or existing lock changes.
+
+### The call is delegated
+
+- **The author delegated the December call to Claude**: the point call, the
+  rationale, the decision distribution and the vote-split distribution. That
+  departs from `LOCKDAY-2026-12.md`, which had the author supply all of them.
+  The delegation is the author's decision, given on 16 December, and is
+  stated in the last line of the locked rationale so the public card does not
+  present the call as the author's own. November delegated the vote-bin
+  weights only (2026-11-03 entry).
+- **Where it ran.** On Linux in a cloud session (Python 3.13), not on the
+  author's Mac, which was not reachable from the session. The network was
+  widened for this lock to `www.bankofengland.co.uk` and `www.ons.gov.uk`
+  only. Two consequences, both known from the 2026-12-07 entries:
+  the build stamp records `%cI` as `+00:00`, so
+  `test_build_info_stamp_fields_agree_with_the_named_commit` will fail on the
+  Mac until the next Mac-made stamp; and no ladder or inference module is
+  rebuilt, so the unrounded-probability difference does not arise. Before
+  any change, the suite here was 244 passed, 1 failed (that stamp test, on
+  the Mac-made stamp), 32 skipped.
+
+### Inputs
+
+- Fresh curve at 20:16 UTC: curve **15 December**, SONIA **3.9862%** dated
+  14 December, freshness guard passed. First node about 14 January 2027,
+  after this decision and before 4 February. `implied_change_bp` **20.24**,
+  below m0's 25bp assumption, so nothing clips. m0: hike **0.8098**, hold
+  **0.1902**, cut **0**. Index 1.4286 from `minutes-2026-11`, the correct
+  document; trailing mean 1.2857. `rehearsal-2026-12-16.json` records the
+  same, under a non-lock name. Fresh inputs are taken again when the lock
+  command runs.
+- The curve predates November CPI (07:00 GMT, 16 December) by a day and
+  postdates the labour market release (15 December). The context panel's
+  4 December read was +16.51bp; the move since is recorded, not interpreted.
+- Every figure in the rationale is checked in `verification/2026-12-16.md`,
+  with periods, publication dates and page hashes. One draft claim failed
+  the check and was corrected before this entry: private-sector pay growth
+  had eased to 3.0% from 3.1%, not held.
+
+### The distributions, fixed before the lock
+
+- **Decision: unshaded.** Hike 0.8098, hold 0.1902, cut 0, equal to m0. The
+  first-node argument is November's: the node falls after this decision.
+  November CPI printed unchanged on headline, core and services. Without a
+  consensus figure its surprise cannot be signed, so it is not a reason to
+  move the number.
+- **Point forecast**: a 25bp rise to 4.25%, six votes to three: Bailey,
+  Greene, Lombardelli, Mann, Pill and Ramsden to raise; Breeden, Dhingra and
+  Taylor to hold. Named alternatives: seven to two with Breeden joining;
+  a hold by five votes to four, with only Greene, Lombardelli, Mann and
+  Pill voting to raise.
+
+| Votes for a hike | Probability |
+|---|---:|
+| 0–2 | 0.0300 |
+| 3 | 0.0500 |
+| 4 | 0.1102 |
+| 5–6 | 0.4000 |
+| 7–8 | 0.3798 |
+| 9 | 0.0300 |
+
+Judgemental weights, not fitted estimates. Coherence as registered on
+7 December: the hike-side bins sum to 0.8098 and the hold-side bins to
+0.1902. Any vote for an increase counts once, whatever its size, so Mann
+counts once at 0.25 or 0.5. Most hold mass sits on the four members who
+signalled another rise; less on Lombardelli stepping back with the
+majority. The 7–8 bin carries nearly as much as the point-forecast bin
+because both split calls to date undercounted members moving towards
+tightening (the November episode named this as December's first check).
+Nine votes needs Taylor, who called November's rise "one-for-now".
+
+Score after the announcement as registered: the sum of squared errors across
+the six bins and the log score of the realised bin, by hand. The pipeline
+continues to score m0 only.

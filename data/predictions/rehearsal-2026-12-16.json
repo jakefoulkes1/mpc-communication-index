@@ -1,0 +1,31 @@
+{
+  "schema": "prediction-v1",
+  "meeting_announcement": "2026-12-17",
+  "lock_timestamp": "2026-12-16T20:22:53+00:00",
+  "code_version": "8b76ec3c9b5e3f9366b000793a163edda32ffb64",
+  "input_hashes": {
+    "corpus_index_json_sha256": "db65b16b6fcf0284fdc1bbdcf81f45f752e1488b5785c1d57d0e6b8fe4462589",
+    "ois_snapshot_sha256": "6c8a1afbf9010866d6315253a64c31df97e64960ed8596f4c13b509c29e076c2"
+  },
+  "m0_market_only": {
+    "meeting_date": "2026-12-17",
+    "curve_as_of": "2026-12-15",
+    "sonia_as_of": "2026-12-14",
+    "forward_rate_pct": 4.1886,
+    "sonia_pct": 3.9862,
+    "assumed_move_bp": 25.0,
+    "lock_offset_days": 3,
+    "implied_change_bp": 20.24,
+    "p_hike": 0.8098,
+    "p_hold": 0.1902,
+    "p_cut": 0.0
+  },
+  "index_current": 1.4286,
+  "index_current_doc_id": "minutes-2026-11",
+  "index_trailing_mean": 1.2857,
+  "index_trailing_n": 4,
+  "point_call": null,
+  "rationale": "TODO(Jake) - written by me before lock",
+  "outcome": null,
+  "scores": null
+}
