@@ -153,8 +153,8 @@
         "p_hold": 0.1902,
         "p_hike": 0.8098
       },
-      "outcome": null,
-      "brier_m0": null
+      "outcome": "hold",
+      "brier_m0": 1.3116
     },
     {
       "filename": "rehearsal-2026-12-16.json",

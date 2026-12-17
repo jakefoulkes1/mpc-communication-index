@@ -4098,3 +4098,69 @@ Nine votes needs Taylor, who called November's rise "one-for-now".
 Score after the announcement as registered: the sum of squared errors across
 the six bins and the log score of the realised bin, by hand. The pipeline
 continues to score m0 only.
+
+## 2026-12-17 — December outcome scored: the call missed; the decision and six-bin vote split scored by hand
+
+The post-announcement entry the 2026-12-16 pre-registration calls for. The
+three earlier lock files and all four tags are untouched; no science module,
+no schema, no code.
+
+### The outcome
+
+- At the meeting ending 16 December, announced 17 December 2026, the MPC
+  voted **5–4 to maintain Bank Rate at 4%**. Bailey, Breeden, Dhingra,
+  Ramsden and Taylor voted to maintain; Greene, Lombardelli, Mann and Pill
+  voted against the proposition, preferring a 0.25pp rise to 4.25%. Checked
+  against the Bank's own page
+  (`monetary-policy-summary-and-minutes/2026/december-2026`, published
+  17 December 2026) before the outcome was written. **Four votes for a hike.**
+- `score_outcomes` scored the file with `hold`. `git diff` on
+  `lock-2026-12.json` touches `outcome` and `scores` only, and every other
+  field equals the `lock-2026-12` tag. The escaped rationale kept the
+  scorer's rewrite clean, as the runbook intended.
+
+### Scores (Brier summed over outcome bins; lower is better)
+
+| forecast | distribution | Brier | log |
+|---|---|---|---|
+| m0, market only (pipeline) | cut 0 / hold 19.02 / hike 80.98 | 1.3116 | 1.6597 |
+| the delegated distribution (by hand) | cut 0 / hold 19.02 / hike 80.98 | 1.3116 | 1.6597 |
+| always-hold reference (pipeline) | hold 100 | 0.0000 | 0.0000 |
+
+- **The point call, a hike, was wrong**: the first miss in four locked
+  calls. The distribution was m0 unshaded (2026-12-16 entry), so it scores
+  exactly as the market does: the miss is the market's and the call's alike,
+  and this meeting says nothing about either relative to the other.
+- **Vote split** (by hand, against the six bins registered on 2026-12-07 and
+  the weights fixed on 2026-12-16; outcome: four votes): 0–2 at 0.0300, 3 at
+  0.0500, **4 at 0.1102**, 5–6 at 0.4000, 7–8 at 0.3798, 9 at 0.0300 gives
+  Brier 0.03² + 0.05² + (1 − 0.1102)² + 0.4² + 0.3798² + 0.03² = **1.1003**;
+  log score −ln 0.1102 = **2.2055**.
+- For scale only, not registered in advance: equal weights on the six bins
+  would have scored Brier 0.8333, log 1.7918. The split forecast did worse
+  than knowing nothing.
+- As registered, the six-bin score is not comparable with the four-bin
+  scores of September (0.3400) and November (0.0171).
+- Decision and vote scores computed with `score_outcomes.brier_score` /
+  `log_score` imported read-only, and the same formulae over the six bins.
+  The schema holds m0 only, so the hand scores live here.
+
+### The point forecast and named members
+
+- Point forecast: hike, 25bp, 6–3. Realised: hold, 5–4, four for a rise.
+- Seven of nine members' directions were called correctly. **Bailey and
+  Ramsden, called to raise, voted to maintain**, and those two votes are the
+  whole error. Greene, Lombardelli, Mann and Pill voted to raise and
+  Breeden, Dhingra and Taylor to maintain, as called.
+- The realised vote is, member for member, the hold alternative named before
+  the lock: five to four, with only Greene, Lombardelli, Mann and Pill
+  voting to raise. It was named, and given 0.1102.
+- The 7–8 bin carried 0.3798 because the two earlier splits had undercounted
+  members moving towards tightening. This time the split overcounted them.
+  Recorded as observation; the interpretation is the episode's.
+
+### Not done in this entry
+
+- The December minutes are not ingested, `votes.csv` is not updated, and
+  `market_history`, the ladder, the inference specifications and
+  `site_context.json` are not rebuilt. Corpus stays at 97 documents.
