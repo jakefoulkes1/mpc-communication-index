@@ -1,9 +1,9 @@
 {
   "schema": "build-info-v1",
-  "last_commit_sha": "63d998fef684fc596dc893e886c44af1b2bace83",
-  "last_commit_short_sha": "63d998f",
-  "last_commit_iso": "2026-12-16T20:27:06+00:00",
-  "last_commit_subject": "Lock call for 17 December 2026",
-  "generated_utc": "2026-12-16T20:27:10+00:00",
+  "last_commit_sha": "da73c1b7f708be6bc513346a7b2570f331df4128",
+  "last_commit_short_sha": "da73c1b",
+  "last_commit_iso": "2026-12-17T21:46:14Z",
+  "last_commit_subject": "Outcome: 17 December 2026 MPC",
+  "generated_utc": "2026-12-17T21:46:14+00:00",
   "note": "Written by pipeline/build_build_info.py from git log -1 at the time it ran. Not a claim about the data's vintage - data/index.json carries its own generated_utc."
 }
